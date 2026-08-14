@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simulador de Asientos Contables</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-marca">
+      <span class="marca-simbolo">SAC</span>
+      <div>
+        <h1>Simulador de Asientos Contables</h1>
+        <p class="subtitulo">Universidad Catolica de El Salvador</p>
+      </div>
+    </div>
+    <div class="header-alumno">
+      Alumno: <strong id="nombre-alumno">-</strong>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="enunciado-caja">
+      <span class="eyebrow">Enunciado economico</span>
+      <p id="enunciado">Cargando ejercicio</p>
+    </section>
+
+    <section class="bloques">
+
+      <article class="bloque bloque-partida">
+        <header class="bloque-header">
+          <span class="bloque-numero">01</span>
+          <div>
+            <h2>Partida</h2>
+            <span class="bloque-sub">Debe / Cargo</span>
+          </div>
+        </header>
+
+        <div class="campo">
+          <label for="partida-grupo">Grupo contable</label>
+          <select id="partida-grupo"></select>
+        </div>
+        <div class="campo">
+          <label for="partida-cuenta">Cuenta</label>
+          <select id="partida-cuenta"></select>
+        </div>
+        <div class="campo">
+          <label for="partida-variacion">Variacion</label>
+          <select id="partida-variacion"></select>
+        </div>
+        <div class="campo">
+          <label for="partida-movimiento">Movimiento</label>
+          <select id="partida-movimiento"></select>
+        </div>
+      </article>
+
+      <article class="bloque bloque-contrapartida">
+        <header class="bloque-header">
+          <span class="bloque-numero">02</span>
+          <div>
+            <h2>Contrapartida</h2>
+            <span class="bloque-sub">Haber / Abono</span>
+          </div>
+        </header>
+
+        <div class="campo">
+          <label for="contrapartida-grupo">Grupo contable</label>
+          <select id="contrapartida-grupo"></select>
+        </div>
+        <div class="campo">
+          <label for="contrapartida-cuenta">Cuenta</label>
+          <select id="contrapartida-cuenta"></select>
+        </div>
+        <div class="campo">
+          <label for="contrapartida-variacion">Variacion</label>
+          <select id="contrapartida-variacion"></select>
+        </div>
+        <div class="campo">
+          <label for="contrapartida-movimiento">Movimiento</label>
+          <select id="contrapartida-movimiento"></select>
+        </div>
+      </article>
+
+    </section>
+
+    <div id="retroalimentacion" class="retroalimentacion oculto"></div>
+
+    <section class="controles">
+      <button id="btn-comprobar" class="btn btn-primario">Comprobar respuesta</button>
+      <button id="btn-limpiar" class="btn btn-secundario">Limpiar selecciones</button>
+      <button id="btn-nuevo" class="btn btn-secundario">Nuevo ejercicio</button>
+    </section>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
